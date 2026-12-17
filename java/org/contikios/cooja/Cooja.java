@@ -2826,7 +2826,7 @@ public class Cooja extends Observable {
       filename = Cooja.EXTERNAL_TOOLS_FREEBSD_SETTINGS_FILENAME;
     } else if (osName.startsWith("linux")) {
       filename = Cooja.EXTERNAL_TOOLS_LINUX_SETTINGS_FILENAME;
-      if (osArch.startsWith("amd64")) {
+      if (osArch.startsWith("amd64") || osArch.startsWith("aarch64")) {
         filename = Cooja.EXTERNAL_TOOLS_LINUX_64_SETTINGS_FILENAME;
       }
     } else {
